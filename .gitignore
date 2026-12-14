@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.pdf
+.vscode/
+.cache/
+adzuna_sample.json
