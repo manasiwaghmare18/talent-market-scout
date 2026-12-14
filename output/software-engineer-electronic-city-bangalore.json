@@ -1,0 +1,49 @@
+{
+  "role": "software engineer",
+  "location": "Electronic City, Bangalore",
+  "generated_at": "2026-12-14 16:34 UTC",
+  "posting_count": 0,
+  "hiring_outlook": "cooling",
+  "outlook_basis": "0 of 0 postings (0%) were posted in the last 7 days of a 30-day window; an even spread would be about 23%. This is a heuristic.",
+  "median_age_days": null,
+  "posted_last_7_days": 0,
+  "top_employers": [],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "postings_with_pay": 0,
+    "disclosure_share": 0.0,
+    "hourly_converted": 0,
+    "dropped_implausible": 0,
+    "median": null,
+    "p25": null,
+    "p75": null
+  },
+  "top_skills": [],
+  "confidence": {
+    "demand": "low",
+    "compensation": "insufficient",
+    "skills": "low"
+  },
+  "summary": "The labour market for software engineers in Electronic City, Bangalore shows a cooling hiring outlook, based on 0 of 0 postings appearing in the last 7 days of a 30-day window. With zero job postings available, demand confidence is low. Pay data is too sparse to report a range due to insufficient compensation confidence. Additionally, skill confidence is low with no top skills reported.",
+  "caveats": [
+    "There are 0 job postings available in the current dataset.",
+    "Compensation confidence is insufficient, so pay data cannot be reported as a range.",
+    "Skill confidence is low because top skills are not available.",
+    "Job-board descriptions are truncated to about 500 characters, so skill counts are likely understated."
+  ],
+  "notes": [
+    "Search plan: {'title_variants': ['Software Engineer', 'Software Developer'], 'location': 'Electronic City, Bangalore', 'country_code': 'in', 'max_days_old': 30, 'target_postings': 100}",
+    "Fetched 0 raw, 0 unique, 0 relevant postings.",
+    "Broadened (retry 1): window 90 days, seniority words removed from titles.",
+    "Fetched 0 raw, 0 unique, 0 relevant postings.",
+    "Broadened (retry 2): window 180 days, titles reduced to core words.",
+    "Fetched 0 raw, 0 unique, 0 relevant postings.",
+    "Analysing 0 postings in batches of 20.",
+    "Only 0 relevant postings after 2 broadening retries; findings are low confidence."
+  ],
+  "files": [
+    "output/software-engineer-electronic-city-bangalore.json",
+    "output/software-engineer-electronic-city-bangalore.md"
+  ]
+}

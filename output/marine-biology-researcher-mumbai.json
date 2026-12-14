@@ -1,0 +1,144 @@
+{
+  "role": "Marine Biology Researcher",
+  "location": "Mumbai",
+  "generated_at": "2026-12-14 16:37 UTC",
+  "posting_count": 23,
+  "hiring_outlook": "cooling",
+  "outlook_basis": "1 of 23 postings (4%) were posted in the last 7 days of a 30-day window; an even spread would be about 23%. This is a heuristic.",
+  "median_age_days": 51.0,
+  "posted_last_7_days": 1,
+  "top_employers": [
+    [
+      "Mercor",
+      9
+    ],
+    [
+      "Colgate-Palmolive",
+      2
+    ],
+    [
+      "Colgate-Palmolive Company",
+      2
+    ],
+    [
+      "Abbott",
+      1
+    ],
+    [
+      "PineBridge Investments",
+      1
+    ],
+    [
+      "EvalLabs",
+      1
+    ],
+    [
+      "J&J Family of Companies",
+      1
+    ],
+    [
+      "Johnson & Johnson",
+      1
+    ]
+  ],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "postings_with_pay": 1,
+    "disclosure_share": 0.043,
+    "hourly_converted": 0,
+    "dropped_implausible": 0,
+    "median": null,
+    "p25": null,
+    "p75": null
+  },
+  "top_skills": [
+    {
+      "skill": "Healthcare",
+      "postings": 3,
+      "share": 0.143
+    },
+    {
+      "skill": "Machine Learning",
+      "postings": 3,
+      "share": 0.143
+    },
+    {
+      "skill": "Pharmaceutical Manufacturing",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "Biology",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "Simulations",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "In vitro release",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "Dissolution",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "Optimization",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "Research",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "Analytical sciences",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "Consumer products",
+      "postings": 2,
+      "share": 0.095
+    },
+    {
+      "skill": "Methodology",
+      "postings": 2,
+      "share": 0.095
+    }
+  ],
+  "confidence": {
+    "demand": "low",
+    "compensation": "insufficient",
+    "skills": "medium"
+  },
+  "summary": "The labour market for Marine Biology Researchers in Mumbai features 23 total postings with a low demand confidence and a cooling hiring outlook, indicated by 1 of 23 postings published in the last 7 days. The median age of these postings is 51 days, and top employers include Mercor with 9 postings. Pay data is too sparse to report a range due to insufficient compensation confidence.",
+  "caveats": [
+    "Hiring outlook is based on a heuristic where 1 of 23 postings were in the last 7 days.",
+    "Compensation confidence is insufficient, meaning pay data is too sparse to report a range.",
+    "Demand confidence is low based on the available posting volume.",
+    "Job-board descriptions are truncated to about 500 characters, so skill counts are likely understated."
+  ],
+  "notes": [
+    "Assumption: Assumed research focus means academic or laboratory-based research roles.",
+    "Search plan: {'title_variants': ['Marine Biology Researcher', 'Marine Research Scientist'], 'location': 'Mumbai', 'country_code': 'in', 'max_days_old': 30, 'target_postings': 100}",
+    "Fetched 0 raw, 0 unique, 0 relevant postings.",
+    "Broadened (retry 1): window 90 days, seniority words removed from titles.",
+    "Fetched 0 raw, 0 unique, 0 relevant postings.",
+    "Broadened (retry 2): window 180 days, titles reduced to core words.",
+    "Fetched 104 raw, 94 unique, 23 relevant postings.",
+    "Analysing 23 postings in batches of 20.",
+    "Only 23 relevant postings after 2 broadening retries; findings are low confidence."
+  ],
+  "files": [
+    "output/marine-biology-researcher-mumbai.json",
+    "output/marine-biology-researcher-mumbai.md"
+  ]
+}
