@@ -1,9 +1,11 @@
-import sys, uuid, json
+import sys, uuid, json, shutil, os
 from langgraph.types import Command
 from src.graph import build_graph
 
-role = sys.argv[1] if len(sys.argv) > 1 else "Engineer"
-location = sys.argv[2] if len(sys.argv) > 2 else "Texas"
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+save_sample = "--sample" in sys.argv
+role = args[0] if len(args) > 0 else "Engineer"
+location = args[1] if len(args) > 1 else "Texas"
 
 app = build_graph()
 config = {"configurable": {"thread_id": str(uuid.uuid4())}}
@@ -43,11 +45,24 @@ if analysis:
     for s in analysis["skills"]["top"][:10]:
         print(f"  {s['skill']}: {s['postings']} postings ({s['share']:.0%})")
     print(f"Batches failed: {analysis['batches']['failed']}/{analysis['batches']['total']}")
-    
+
 brief = result.get("brief")
 if brief:
     print("\nBRIEF")
     print(brief["summary"])
-    print("Outlook:", brief["hiring_outlook"], "|", brief["outlook_basis"])
+    print("Hiring outlook:", brief["hiring_outlook"], "|", brief["outlook_reason"])
+    print("Posting momentum:", brief["posting_momentum"], "|", brief["momentum_basis"])
+    print("Recommended title:", brief["recommended_title"])
+    print("Salary band:", brief["salary_band"])
+    print("Lead skills:", ", ".join(brief["lead_skills"]))
     print("Confidence:", brief["confidence"])
+    print("Run notes:")
+    for n in brief["run_notes"]:
+        print(" -", n)
     print("Saved:", ", ".join(brief["files"]))
+
+    if save_sample:
+        os.makedirs("samples", exist_ok=True)
+        for f in brief["files"]:
+            shutil.copy(f, os.path.join("samples", os.path.basename(f)))
+        print("Copied to samples/")

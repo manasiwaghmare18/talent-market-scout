@@ -39,27 +39,38 @@ elif res and res.get("brief"):
     st.subheader(f"{b['role']} in {b['location']}")
     m1, m2, m3, m4 = st.columns(4)
     m1.metric("Postings", b["posting_count"])
-    m2.metric("Hiring outlook", b["hiring_outlook"].title())
+    m2.metric("Hiring outlook", b["hiring_outlook"])
     m3.metric("Median age (days)", b["median_age_days"])
     m4.metric("Posted last 7 days", b["posted_last_7_days"])
     st.write(b["summary"])
-    st.caption(b["outlook_basis"])
+    st.caption(f"Outlook reason: {b['outlook_reason']}")
+    st.caption(f"Posting momentum ({b['posting_momentum']}): {b['momentum_basis']}")
+
+    st.markdown("#### Insights")
+    for i in b["insights"]:
+        st.write(f"- {i['finding']} (confidence: {i['confidence']}, {i['postings']} postings)")
+
+    st.markdown("#### Recommendations")
+    st.write(f"- Suggested job title: {b['recommended_title']}")
+    st.write(f"- Salary band: {b['salary_band']}")
+    st.write("- Lead the job description with: " + (", ".join(b["lead_skills"]) or "n/a"))
 
     left, right = st.columns(2)
     with left:
         st.markdown(f"#### Top skills (confidence: {b['confidence']['skills']})")
         if b["top_skills"]:
-                df = pd.DataFrame(b["top_skills"])
-                chart = alt.Chart(df).mark_bar().encode(
-                    x=alt.X("postings:Q", title="Postings"),
-                    y=alt.Y("skill:N", sort="-x", title=None,
+            df = pd.DataFrame(b["top_skills"])
+            chart = alt.Chart(df).mark_bar().encode(
+                x=alt.X("postings:Q", title="Postings"),
+                y=alt.Y("skill:N", sort="-x", title=None,
                         axis=alt.Axis(labelLimit=300)),
-                    tooltip=["skill", "postings", alt.Tooltip("share:Q", format=".0%")],
-                )
-                st.altair_chart(chart, use_container_width=True)
+                tooltip=["skill", "postings", alt.Tooltip("share:Q", format=".0%")],
+            )
+            st.altair_chart(chart, use_container_width=True)
     with right:
         st.markdown("#### Top employers")
-        st.table(pd.DataFrame(b["top_employers"], columns=["Employer", "Postings"]))
+        if b["top_employers"]:
+            st.table(pd.DataFrame(b["top_employers"], columns=["Employer", "Postings"]))
         c = b["compensation"]
         st.markdown(f"#### Compensation (confidence: {b['confidence']['compensation']})")
         if c.get("median"):
@@ -72,7 +83,7 @@ elif res and res.get("brief"):
     for x in b["caveats"]:
         st.write("- " + x)
     with st.expander("Run notes"):
-        for n in b["notes"]:
+        for n in b["run_notes"]:
             st.write("- " + n)
 
     jp, mp = b["files"]

@@ -1,0 +1,172 @@
+{
+  "role": "software engineer",
+  "location": "Austin",
+  "generated_at": "2026-12-14 17:03 UTC",
+  "posting_count": 97,
+  "summary": "In Austin, there are 97 software engineer postings over the past 30 days with strong momentum, all posted in the last 7 days. Median annual compensation is 146133 USD, with 20 postings disclosing pay.",
+  "insights": [
+    {
+      "finding": "97 relevant postings; median age 1 days; 97 posted in the last 7 days.",
+      "confidence": "high",
+      "postings": 97
+    },
+    {
+      "finding": "Top employer is Oracle with 14 postings.",
+      "confidence": "high",
+      "postings": 14
+    },
+    {
+      "finding": "Pay is disclosed in 21% of postings.",
+      "confidence": "high",
+      "postings": 20
+    },
+    {
+      "finding": "Java is the most requested skill (24% of postings with skills).",
+      "confidence": "low",
+      "postings": 11
+    }
+  ],
+  "recommended_title": "Software Engineer",
+  "salary_band": "107,500 to 169,012 USD/yr (middle 50%, median 146,133)",
+  "lead_skills": [
+    "Java",
+    "Artificial Intelligence",
+    "Oracle Cloud Infrastructure",
+    "SQL",
+    "Python"
+  ],
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "High demand volume and strong posting momentum indicate a competitive market.",
+  "posting_momentum": "strong",
+  "momentum_basis": "97 of 97 postings (100%) were posted in the last 7 days of a 30-day window; an even spread would be about 23%. This is a heuristic.",
+  "median_age_days": 1.0,
+  "posted_last_7_days": 97,
+  "top_employers": [
+    [
+      "Oracle",
+      14
+    ],
+    [
+      "Amazon",
+      10
+    ],
+    [
+      "Charles Schwab",
+      6
+    ],
+    [
+      "Deloitte",
+      6
+    ],
+    [
+      "Akamai Technologies, Inc.",
+      4
+    ],
+    [
+      "Actalent",
+      4
+    ],
+    [
+      "Oracle Corporation",
+      4
+    ],
+    [
+      "AMD",
+      3
+    ]
+  ],
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "postings_with_pay": 20,
+    "disclosure_share": 0.206,
+    "hourly_converted": 0,
+    "dropped_implausible": 0,
+    "median": 146133,
+    "p25": 107500,
+    "p75": 169012
+  },
+  "top_skills": [
+    {
+      "skill": "Java",
+      "postings": 11,
+      "share": 0.244
+    },
+    {
+      "skill": "Artificial Intelligence",
+      "postings": 3,
+      "share": 0.067
+    },
+    {
+      "skill": "Oracle Cloud Infrastructure",
+      "postings": 3,
+      "share": 0.067
+    },
+    {
+      "skill": "SQL",
+      "postings": 3,
+      "share": 0.067
+    },
+    {
+      "skill": "Python",
+      "postings": 3,
+      "share": 0.067
+    },
+    {
+      "skill": "CI/CD",
+      "postings": 2,
+      "share": 0.044
+    },
+    {
+      "skill": "Linux",
+      "postings": 2,
+      "share": 0.044
+    },
+    {
+      "skill": "AWS",
+      "postings": 2,
+      "share": 0.044
+    },
+    {
+      "skill": "Machine Learning",
+      "postings": 2,
+      "share": 0.044
+    },
+    {
+      "skill": "AI",
+      "postings": 2,
+      "share": 0.044
+    },
+    {
+      "skill": "Tridium Niagara",
+      "postings": 2,
+      "share": 0.044
+    },
+    {
+      "skill": "Building Automation",
+      "postings": 2,
+      "share": 0.044
+    }
+  ],
+  "confidence": {
+    "demand": "high",
+    "compensation": "high",
+    "skills": "low"
+  },
+  "caveats": [
+    "Only 20 postings disclose pay.",
+    "Skills data confidence is low.",
+    "Job-board descriptions are truncated to about 500 characters, so skill counts are likely understated."
+  ],
+  "run_notes": [
+    "Search plan: {'title_variants': ['Software Engineer', 'Software Developer'], 'location': 'Austin', 'country_code': 'us', 'max_days_old': 30, 'target_postings': 100}",
+    "Fetched 200 raw, 146 unique, 97 relevant postings.",
+    "Analysing 97 postings in batches of 20.",
+    "Postings analysed: 97 (batches failed: 0/5).",
+    "Asked: ['What specific type of engineer are you looking for, such as software, civil, or mechanical?', 'Which city or region in Texas are you targeting?'] | Answered: software engineer, Austin"
+  ],
+  "files": [
+    "output/software-engineer-austin.json",
+    "output/software-engineer-austin.md"
+  ]
+}

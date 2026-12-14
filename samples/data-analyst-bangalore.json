@@ -1,0 +1,171 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-14 17:00 UTC",
+  "posting_count": 65,
+  "summary": "There are 65 postings for Data Analyst in Bangalore over the last 30 days, showing strong momentum with 51 posted in the last 7 days. Pay data is too sparse for a range as only 2 postings disclose compensation.",
+  "insights": [
+    {
+      "finding": "65 relevant postings; median age 4 days; 51 posted in the last 7 days.",
+      "confidence": "high",
+      "postings": 65
+    },
+    {
+      "finding": "Top employer is Natwest Group with 5 postings.",
+      "confidence": "high",
+      "postings": 5
+    },
+    {
+      "finding": "Pay is disclosed in 3% of postings.",
+      "confidence": "insufficient",
+      "postings": 2
+    },
+    {
+      "finding": "ETL is the most requested skill (17% of postings with skills).",
+      "confidence": "medium",
+      "postings": 9
+    }
+  ],
+  "recommended_title": "Data Analyst",
+  "salary_band": "Insufficient pay data to recommend a band",
+  "lead_skills": [
+    "ETL",
+    "Data Pipelines",
+    "Data Modeling",
+    "SQL",
+    "Python"
+  ],
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "High demand volume and strong recent posting momentum make this a competitive market for employers.",
+  "posting_momentum": "strong",
+  "momentum_basis": "51 of 65 postings (78%) were posted in the last 7 days of a 30-day window; an even spread would be about 23%. This is a heuristic.",
+  "median_age_days": 4.0,
+  "posted_last_7_days": 51,
+  "top_employers": [
+    [
+      "Natwest Group",
+      5
+    ],
+    [
+      "Amazon",
+      4
+    ],
+    [
+      "TE Connectivity",
+      3
+    ],
+    [
+      "Schneider Electric",
+      2
+    ],
+    [
+      "Cisco",
+      2
+    ],
+    [
+      "Danaher Corporation",
+      2
+    ],
+    [
+      "Novo Nordisk",
+      2
+    ],
+    [
+      "BlackRock",
+      2
+    ]
+  ],
+  "compensation": {
+    "currency": "INR",
+    "period": "annual",
+    "postings_with_pay": 2,
+    "disclosure_share": 0.031,
+    "hourly_converted": 0,
+    "dropped_implausible": 0,
+    "median": null,
+    "p25": null,
+    "p75": null
+  },
+  "top_skills": [
+    {
+      "skill": "ETL",
+      "postings": 9,
+      "share": 0.167
+    },
+    {
+      "skill": "Data Pipelines",
+      "postings": 9,
+      "share": 0.167
+    },
+    {
+      "skill": "Data Modeling",
+      "postings": 8,
+      "share": 0.148
+    },
+    {
+      "skill": "SQL",
+      "postings": 6,
+      "share": 0.111
+    },
+    {
+      "skill": "Python",
+      "postings": 4,
+      "share": 0.074
+    },
+    {
+      "skill": "Cloud Computing",
+      "postings": 3,
+      "share": 0.056
+    },
+    {
+      "skill": "PySpark",
+      "postings": 3,
+      "share": 0.056
+    },
+    {
+      "skill": "Machine Learning",
+      "postings": 3,
+      "share": 0.056
+    },
+    {
+      "skill": "Data Ingestion",
+      "postings": 2,
+      "share": 0.037
+    },
+    {
+      "skill": "Biotechnology",
+      "postings": 2,
+      "share": 0.037
+    },
+    {
+      "skill": "Continuous Improvement",
+      "postings": 2,
+      "share": 0.037
+    },
+    {
+      "skill": "Artificial Intelligence",
+      "postings": 2,
+      "share": 0.037
+    }
+  ],
+  "confidence": {
+    "demand": "high",
+    "compensation": "insufficient",
+    "skills": "medium"
+  },
+  "caveats": [
+    "Compensation data is insufficient with only 2 postings with pay.",
+    "Top employers account for a small fraction of the total 65 postings.",
+    "Job-board descriptions are truncated to about 500 characters, so skill counts are likely understated."
+  ],
+  "run_notes": [
+    "Search plan loaded from cache: {'title_variants': ['Data Analyst', 'Business Intelligence Analyst'], 'location': 'Bangalore', 'country_code': 'in', 'max_days_old': 30, 'target_postings': 100}",
+    "Fetched 100 raw, 93 unique, 65 relevant postings.",
+    "Analysing 65 postings in batches of 20.",
+    "Postings analysed: 65 (batches failed: 0/4)."
+  ],
+  "files": [
+    "output/data-analyst-bangalore.json",
+    "output/data-analyst-bangalore.md"
+  ]
+}
