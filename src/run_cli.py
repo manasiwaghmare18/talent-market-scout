@@ -18,4 +18,7 @@ while "__interrupt__" in result:
     result = app.invoke(Command(resume=answer), config)
 
 print("\nFinal role/location:", result["role"], "|", result["location"])
-print("Notes:", result.get("notes"))
+print("Postings kept:", len(result.get("postings", [])))
+print("Broaden retries used:", result.get("fetch_retries"))
+for n in result.get("notes", []):
+    print(" -", n)

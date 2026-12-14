@@ -1,3 +1,5 @@
+from src.nodes_fetch import (plan_search, fetch_postings, route_after_fetch,
+                             broaden_search, analyse)
 from langchain_core.messages import SystemMessage, HumanMessage
 from langgraph.graph import StateGraph, START, END
 from langgraph.checkpoint.memory import MemorySaver
@@ -59,8 +61,6 @@ def ask_user(state: AgentState):
             "clarify_rounds": state.get("clarify_rounds", 0) + 1}
 
 
-def plan_search(state: AgentState):
-    return {"notes": [f"(placeholder) would now search: {state['role']} in {state['location']}"]}
 
 
 def build_graph():
@@ -69,11 +69,18 @@ def build_graph():
     g.add_node("check_clarity", check_clarity)
     g.add_node("ask_user", ask_user)
     g.add_node("plan_search", plan_search)
+    g.add_node("fetch_postings", fetch_postings)
+    g.add_node("broaden_search", broaden_search)
+    g.add_node("analyse", analyse)
 
     g.add_edge(START, "intake")
     g.add_edge("intake", "check_clarity")
     g.add_conditional_edges("check_clarity", route_after_clarity,
                             {"ask_user": "ask_user", "plan_search": "plan_search"})
     g.add_edge("ask_user", "check_clarity")
-    g.add_edge("plan_search", END)
+    g.add_edge("plan_search", "fetch_postings")
+    g.add_conditional_edges("fetch_postings", route_after_fetch,
+                            {"broaden": "broaden_search", "analyse": "analyse"})
+    g.add_edge("broaden_search", "fetch_postings")
+    g.add_edge("analyse", END)
     return g.compile(checkpointer=MemorySaver())
