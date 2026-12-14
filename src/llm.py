@@ -8,7 +8,7 @@ FALLBACK = os.getenv("GEMINI_FALLBACK_MODEL", PRIMARY)
 
 
 def get_llm(model: str | None = None):
-    return ChatGoogleGenerativeAI(model=model or PRIMARY)
+    return ChatGoogleGenerativeAI(model=model or PRIMARY, temperature=0)
 
 
 def structured_call(schema, messages, retries: int = 3):

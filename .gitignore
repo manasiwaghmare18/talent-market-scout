@@ -5,4 +5,4 @@ __pycache__/
 *.pdf
 .vscode/
 .cache/
-adzuna_sample.json
+adzuna_sample.json.cache/

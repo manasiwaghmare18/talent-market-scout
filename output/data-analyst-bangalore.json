@@ -1,28 +1,24 @@
 {
   "role": "Data Analyst",
   "location": "Bangalore",
-  "generated_at": "2026-12-14 15:06 UTC",
-  "posting_count": 77,
+  "generated_at": "2026-12-14 16:28 UTC",
+  "posting_count": 72,
   "hiring_outlook": "strong",
-  "outlook_basis": "51 of 77 postings (66%) were posted in the last 7 days of a 30-day window; an even spread would be about 23%. This is a heuristic.",
+  "outlook_basis": "52 of 72 postings (72%) were posted in the last 7 days of a 30-day window; an even spread would be about 23%. This is a heuristic.",
   "median_age_days": 4.0,
-  "posted_last_7_days": 51,
+  "posted_last_7_days": 52,
   "top_employers": [
     [
       "Natwest Group",
       5
     ],
     [
-      "Amazon",
-      4
-    ],
-    [
       "TE Connectivity",
-      3
+      5
     ],
     [
-      "Lokal App",
-      2
+      "Amazon",
+      5
     ],
     [
       "Schneider Electric",
@@ -33,102 +29,107 @@
       2
     ],
     [
-      "ThermoFisher Scientific",
+      "Danaher Corporation",
       2
     ],
     [
-      "Target",
+      "Novo Nordisk",
+      2
+    ],
+    [
+      "BlackRock",
       2
     ]
   ],
   "compensation": {
     "currency": "INR",
     "period": "annual",
-    "postings_with_pay": 4,
-    "disclosure_share": 0.052,
+    "postings_with_pay": 2,
+    "disclosure_share": 0.028,
     "hourly_converted": 0,
     "dropped_implausible": 0,
-    "median": 1425000,
-    "p25": 1200000,
-    "p75": 1575000
+    "median": null,
+    "p25": null,
+    "p75": null
   },
   "top_skills": [
     {
       "skill": "ETL",
-      "postings": 12,
-      "share": 0.203
+      "postings": 9,
+      "share": 0.196
     },
     {
       "skill": "Data Pipelines",
-      "postings": 10,
-      "share": 0.169
-    },
-    {
-      "skill": "Data Modeling",
-      "postings": 9,
-      "share": 0.153
+      "postings": 7,
+      "share": 0.152
     },
     {
       "skill": "SQL",
-      "postings": 7,
-      "share": 0.119
+      "postings": 6,
+      "share": 0.13
     },
     {
-      "skill": "Artificial Intelligence",
+      "skill": "Data Modeling",
       "postings": 4,
-      "share": 0.068
+      "share": 0.087
     },
     {
-      "skill": "PySpark",
+      "skill": "Machine Learning",
       "postings": 4,
-      "share": 0.068
+      "share": 0.087
     },
     {
       "skill": "Python",
       "postings": 4,
-      "share": 0.068
+      "share": 0.087
+    },
+    {
+      "skill": "Generative AI",
+      "postings": 3,
+      "share": 0.065
+    },
+    {
+      "skill": "PySpark",
+      "postings": 3,
+      "share": 0.065
+    },
+    {
+      "skill": "Continuous Improvement",
+      "postings": 2,
+      "share": 0.043
+    },
+    {
+      "skill": "Software Development",
+      "postings": 2,
+      "share": 0.043
+    },
+    {
+      "skill": "AWS",
+      "postings": 2,
+      "share": 0.043
     },
     {
       "skill": "ELT",
-      "postings": 4,
-      "share": 0.068
-    },
-    {
-      "skill": "Business Analysis",
-      "postings": 4,
-      "share": 0.068
-    },
-    {
-      "skill": "Machine Learning",
-      "postings": 3,
-      "share": 0.051
-    },
-    {
-      "skill": "Data Governance",
-      "postings": 3,
-      "share": 0.051
-    },
-    {
-      "skill": "Azure",
       "postings": 2,
-      "share": 0.034
+      "share": 0.043
     }
   ],
   "confidence": {
     "demand": "high",
-    "compensation": "low",
+    "compensation": "insufficient",
     "skills": "medium"
   },
-  "summary": "The labour market for Data Analysts in Bangalore shows strong demand based on 77 total postings, with high confidence in demand. Pay data is sparse to report a range due to low compensation confidence, though 4 postings disclosed pay with a median of 1,425,000 INR annually. Top skills include ETL and Data Pipelines, supported by medium skills confidence. The hiring outlook is strong, driven by 51 postings in the last 7 days.",
+  "summary": "The Data Analyst role in Bangalore shows a strong demand outlook with 72 total postings, driven by 52 postings in the last 7 days. Demand confidence is high, and skills confidence is medium, led by top skills such as ETL and Data Pipelines. However, compensation confidence is insufficient because pay data is too sparse to report a range based on only 2 postings with pay. Top employers hiring for this role include Natwest Group, TE Connectivity, and Amazon with 5 postings each.",
   "caveats": [
-    "Compensation confidence is low because only 4 postings included pay data.",
-    "The outlook basis relies on a heuristic regarding posting dates within a 30-day window.",
-    "Skills data confidence is medium."
+    "Compensation confidence is insufficient, meaning pay data is too sparse to report a range.",
+    "The hiring outlook basis is a heuristic relying on recent posting velocity.",
+    "Skills confidence is at a medium level based on available data.",
+    "Job-board descriptions are truncated to about 500 characters, so skill counts are likely understated."
   ],
   "notes": [
-    "Search plan: {'title_variants': ['Data Analyst', 'Business Data Analyst'], 'location': 'Bangalore', 'country_code': 'in', 'max_days_old': 30, 'target_postings': 100}",
-    "Fetched 155 raw, 116 unique, 77 relevant postings.",
-    "Analysing 77 postings in batches of 20."
+    "Search plan loaded from cache: {'title_variants': ['Data Analyst', 'Business Intelligence Analyst'], 'location': 'Bangalore', 'country_code': 'in', 'max_days_old': 30, 'target_postings': 100}",
+    "Fetched 116 raw, 106 unique, 72 relevant postings.",
+    "Analysing 72 postings in batches of 20."
   ],
   "files": [
     "output/data-analyst-bangalore.json",

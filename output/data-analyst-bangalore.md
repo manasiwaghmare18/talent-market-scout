@@ -1,33 +1,34 @@
 # Market brief: Data Analyst in Bangalore
-_Generated 2026-12-14 15:06 UTC_
+_Generated 2026-12-14 16:28 UTC_
 
-The labour market for Data Analysts in Bangalore shows strong demand based on 77 total postings, with high confidence in demand. Pay data is sparse to report a range due to low compensation confidence, though 4 postings disclosed pay with a median of 1,425,000 INR annually. Top skills include ETL and Data Pipelines, supported by medium skills confidence. The hiring outlook is strong, driven by 51 postings in the last 7 days.
+The Data Analyst role in Bangalore shows a strong demand outlook with 72 total postings, driven by 52 postings in the last 7 days. Demand confidence is high, and skills confidence is medium, led by top skills such as ETL and Data Pipelines. However, compensation confidence is insufficient because pay data is too sparse to report a range based on only 2 postings with pay. Top employers hiring for this role include Natwest Group, TE Connectivity, and Amazon with 5 postings each.
 
 ## Demand
-- Postings analysed: 77 (confidence: high)
-- Median posting age: 4.0 days; 51 posted in last 7 days
-- Hiring outlook: **strong**. 51 of 77 postings (66%) were posted in the last 7 days of a 30-day window; an even spread would be about 23%. This is a heuristic.
-- Top employers: Natwest Group (5), Amazon (4), TE Connectivity (3), Lokal App (2), Schneider Electric (2), Cisco (2), ThermoFisher Scientific (2), Target (2)
+- Postings analysed: 72 (confidence: high)
+- Median posting age: 4.0 days; 52 posted in last 7 days
+- Hiring outlook: **strong**. 52 of 72 postings (72%) were posted in the last 7 days of a 30-day window; an even spread would be about 23%. This is a heuristic.
+- Top employers: Natwest Group (5), TE Connectivity (5), Amazon (5), Schneider Electric (2), Cisco (2), Danaher Corporation (2), Novo Nordisk (2), BlackRock (2)
 
 ## Compensation
-- 1,425,000 INR/yr (p25 1,200,000, p75 1,575,000)
-- Based on 4 postings with pay (5%); confidence: low
+- Not enough pay data to report
+- Based on 2 postings with pay (3%); confidence: insufficient
 
 ## Top skills (confidence: medium)
-- ETL: 12 postings (20%)
-- Data Pipelines: 10 postings (17%)
-- Data Modeling: 9 postings (15%)
-- SQL: 7 postings (12%)
-- Artificial Intelligence: 4 postings (7%)
-- PySpark: 4 postings (7%)
-- Python: 4 postings (7%)
-- ELT: 4 postings (7%)
-- Business Analysis: 4 postings (7%)
-- Machine Learning: 3 postings (5%)
-- Data Governance: 3 postings (5%)
-- Azure: 2 postings (3%)
+- ETL: 9 postings (20%)
+- Data Pipelines: 7 postings (15%)
+- SQL: 6 postings (13%)
+- Data Modeling: 4 postings (9%)
+- Machine Learning: 4 postings (9%)
+- Python: 4 postings (9%)
+- Generative AI: 3 postings (6%)
+- PySpark: 3 postings (6%)
+- Continuous Improvement: 2 postings (4%)
+- Software Development: 2 postings (4%)
+- AWS: 2 postings (4%)
+- ELT: 2 postings (4%)
 
 ## Caveats
-- Compensation confidence is low because only 4 postings included pay data.
-- The outlook basis relies on a heuristic regarding posting dates within a 30-day window.
-- Skills data confidence is medium.
+- Compensation confidence is insufficient, meaning pay data is too sparse to report a range.
+- The hiring outlook basis is a heuristic relying on recent posting velocity.
+- Skills confidence is at a medium level based on available data.
+- Job-board descriptions are truncated to about 500 characters, so skill counts are likely understated.
