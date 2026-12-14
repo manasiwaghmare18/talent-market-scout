@@ -5,6 +5,8 @@ A human-in-the-loop AI agent, built with LangGraph and LangChain, that turns a h
 they pay, which skills employers want, and how hard the role is to hire for. It uses real
 postings from the Adzuna jobs API.
 
+Demo Walkthrough:  https://drive.google.com/file/d/1p6d__JDuveHI36FpNkS8GWKdvetYdFBu/view?usp=drive_link
+
 ## How it works
 intake -> check_clarity -> (ask_user | plan_search) -> fetch_postings
 -> (broaden_search | prepare_analysis) -> analyse_batch (parallel)
