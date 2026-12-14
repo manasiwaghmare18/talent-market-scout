@@ -51,12 +51,11 @@ class MarketBrief(BaseModel):
     run_notes: RunNotes
 
 
-class BatchSkills(BaseModel):
-    """Per-posting skills extracted by the LLM (one list per posting id)."""
-    postings: list["PostingSkills"]
-
-
 class PostingSkills(BaseModel):
-    id: str
-    skills: list[str] = Field(description="Canonical skill names, e.g. PostgreSQL not Postgres")
-    is_relevant: bool = True
+    id: str = Field(description="The posting id exactly as given")
+    skills: list[str] = Field(description="Up to 12 canonical skills/tools, e.g. PostgreSQL not Postgres")
+
+
+class BatchSkills(BaseModel):
+    postings: list[PostingSkills]
+

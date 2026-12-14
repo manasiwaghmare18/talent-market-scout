@@ -19,5 +19,7 @@ class AgentState(TypedDict, total=False):
     # analysis and output (later steps)
     analysis: dict
     brief: dict
+    
     # assumptions and warnings, appended by any node
     notes: Annotated[list[str], operator.add]
+    batch_results: Annotated[list[dict], operator.add]   # one entry per parallel batch

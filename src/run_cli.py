@@ -1,4 +1,4 @@
-import sys, uuid
+import sys, uuid, json
 from langgraph.types import Command
 from src.graph import build_graph
 
@@ -22,3 +22,32 @@ print("Postings kept:", len(result.get("postings", [])))
 print("Broaden retries used:", result.get("fetch_retries"))
 for n in result.get("notes", []):
     print(" -", n)
+
+analysis = result.get("analysis")
+print("\nANALYSIS:")
+print(json.dumps(analysis, indent=2, ensure_ascii=False, default=str))
+
+if analysis:
+    comp = analysis["compensation"]
+    print("\nQUICK VIEW")
+    print(f"Median age of postings: {analysis['demand']['median_age_days']} days")
+    print(f"Posted in last 7 days: {analysis['demand']['posted_last_7_days']}")
+    print(f"Pay disclosed: {comp['postings_with_pay']} postings "
+          f"({comp['disclosure_share']:.0%})")
+    if comp["median"] and comp["postings_with_pay"] >= 3:
+        print(f"Median pay: {comp['median']:,} {comp['currency']}/year "
+              f"(p25 {comp['p25']}, p75 {comp['p75']})")
+    else:
+        print("Median pay: not enough pay data")
+    print("Top skills:")
+    for s in analysis["skills"]["top"][:10]:
+        print(f"  {s['skill']}: {s['postings']} postings ({s['share']:.0%})")
+    print(f"Batches failed: {analysis['batches']['failed']}/{analysis['batches']['total']}")
+    
+brief = result.get("brief")
+if brief:
+    print("\nBRIEF")
+    print(brief["summary"])
+    print("Outlook:", brief["hiring_outlook"], "|", brief["outlook_basis"])
+    print("Confidence:", brief["confidence"])
+    print("Saved:", ", ".join(brief["files"]))

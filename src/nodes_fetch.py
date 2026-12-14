@@ -6,6 +6,9 @@ from src.schemas import SearchPlan
 from src.llm import structured_call, get_llm
 from src.tools import search_jobs
 
+
+
+
 MIN_POSTINGS = 30      # below this, evidence is too thin to analyse confidently
 MAX_RETRIES = 2        # PDF: broaden at most twice
 MAX_PAGES = 2          # 50 postings per page; keeps API calls low
@@ -124,10 +127,3 @@ def broaden_search(state: AgentState):
     return {"plan": plan, "fetch_retries": n, "notes": [note]}
 
 
-def analyse(state: AgentState):
-    n = len(state.get("postings", []))
-    extra = []
-    if n < MIN_POSTINGS:
-        extra.append(f"Only {n} relevant postings after {state.get('fetch_retries', 0)} "
-                     "broadening retries; findings are low confidence.")
-    return {"notes": [f"(placeholder) would now analyse {n} postings"] + extra}

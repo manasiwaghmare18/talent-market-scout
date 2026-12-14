@@ -1,5 +1,7 @@
-from src.nodes_fetch import (plan_search, fetch_postings, route_after_fetch,
-                             broaden_search, analyse)
+from src.nodes_fetch import plan_search, fetch_postings, route_after_fetch, broaden_search
+from src.nodes_analysis import prepare_analysis, fan_out, analyse_batch, merge_analysis
+from src.brief import build_brief
+
 from langchain_core.messages import SystemMessage, HumanMessage
 from langgraph.graph import StateGraph, START, END
 from langgraph.checkpoint.memory import MemorySaver
@@ -71,7 +73,9 @@ def build_graph():
     g.add_node("plan_search", plan_search)
     g.add_node("fetch_postings", fetch_postings)
     g.add_node("broaden_search", broaden_search)
-    g.add_node("analyse", analyse)
+    g.add_node("prepare_analysis", prepare_analysis)
+    g.add_node("analyse_batch", analyse_batch)
+    g.add_node("merge_analysis", merge_analysis)
 
     g.add_edge(START, "intake")
     g.add_edge("intake", "check_clarity")
@@ -80,7 +84,12 @@ def build_graph():
     g.add_edge("ask_user", "check_clarity")
     g.add_edge("plan_search", "fetch_postings")
     g.add_conditional_edges("fetch_postings", route_after_fetch,
-                            {"broaden": "broaden_search", "analyse": "analyse"})
+                            {"broaden": "broaden_search", "analyse": "prepare_analysis"})
     g.add_edge("broaden_search", "fetch_postings")
-    g.add_edge("analyse", END)
+    g.add_conditional_edges("prepare_analysis", fan_out)
+    g.add_edge("analyse_batch", "merge_analysis")
+    g.add_node("build_brief", build_brief)
+    # replace: g.add_edge("merge_analysis", END)
+    g.add_edge("merge_analysis", "build_brief")
+    g.add_edge("build_brief", END)
     return g.compile(checkpointer=MemorySaver())
